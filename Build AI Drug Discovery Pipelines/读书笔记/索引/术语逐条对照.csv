@@ -1,0 +1,719 @@
+﻿原书词头,中文名,PDF物理页,原书距页顶pt,相关卷,第17篇释义行
+26S Proteasome,26S 蛋白酶体,680,337,15,704
+50% Inhibitory Concentration (IC50),半数抑制浓度,680,373,3,705
+505(b)(1) Regulatory Pathway,505(b)(1) 申报途径,680,423,17,706
+505(b)(2) Regulatory Pathway,505(b)(2) 申报途径,680,460,17,707
+5R Framework,5R 框架,680,522,15,708
+Ab initio Prediction,从头预测,681,52,12,714
+Absorption,吸收,681,101,1,715
+Accelerated Approval,加速批准,681,126,17,716
+Acquisition Functions,采集函数,681,213,9,717
+Activation Function,激活函数,681,250,8,718
+Active Generation,主动生成,681,287,10,719
+Active Learning,主动学习,681,324,9,720
+"Activity, or potency",效价,681,361,1,721
+Activity Cliffs,活性悬崖,681,423,2,722
+Adam,Adam 优化器,681,447,8,723
+AdamW,解耦权重衰减的 Adam,681,485,8,724
+Adaptive Layer Normalization (AdaLN),自适应层归一化,681,522,12,725
+Adjacency Matrix,邻接矩阵,681,559,11,726
+ADMET,吸收、分布、代谢、排泄与毒性,682,52,1,727
+Adversarial Validation,对抗验证,682,89,5,728
+Agglomerative Clustering,凝聚层次聚类,682,126,7,729
+AI Virtual Cells (AIVCs),虚拟细胞,682,163,15,730
+Alpha Carbon (Cα),α 碳,682,213,12,731
+Alpha-helix,α 螺旋,682,250,12,732
+Amino Acid (AA),氨基酸,682,287,12,733
+Amyloid Fibrils,淀粉样纤维,682,324,12,734
+Angiogenesis,血管生成,682,361,9,735
+Anomaly Detection,异常检测,682,398,4,736
+Antibody Heavy Chains,抗体重链,682,435,12,737
+Antibody-drug Conjugates (ADCs),抗体偶联药物,682,472,15,738
+Antisense Oligonucleotides (ASOs),反义寡核苷酸,682,522,15,739
+"Antitarget, or off-target",反靶点与脱靶,682,559,3,740
+Applicability Domain (AD),适用域,682,584,6,741
+Area Under the ROC Curve (ROC AUC),ROC 曲线下面积,683,52,5,742
+Aromaticity,芳香性,683,89,2,743
+Artificial Neuron,人工神经元,683,126,8,744
+Association Rate Constant (kon),结合速率常数,683,151,6,745
+ATAC-seq,染色质可及性测序,683,200,15,746
+Atomic Framework,原子框架,683,238,7,747
+ATP-binding Pocket,ATP 结合口袋,683,274,8,748
+Attention Sink,注意力汇聚点,683,312,12,749
+Attributed Graph,属性图,683,349,11,750
+AutoDock Vina,AutoDock Vina 对接软件,683,373,9,751
+Autograd,自动微分引擎,683,398,8,752
+Automatic Differentiation,自动微分,683,423,8,753
+Autoregressive Process,自回归过程,683,447,10,754
+Average Linkage,平均连接,683,485,7,755
+B-cell Receptor (BCR),B 细胞受体,683,510,12,761
+Backward Pass,反向计算,683,546,8,762
+Backpropagation,反向传播,684,52,8,763
+Bagging (Bootstrap Aggregating),自助聚合,684,89,5,764
+Bandwidth,带宽,684,126,7,765
+Batch Effect Correction,批次效应校正,684,163,13,766
+Batch Size,批大小,684,200,8,767
+Bemis-Murcko Scaffolds,Bemis–Murcko 骨架,684,225,4,768
+Best Matching Unit (BMU),最佳匹配单元,684,262,7,769
+Best-in-class Drug,同类最佳药物,684,287,1,770
+Beta-sheet,β 折叠片,684,324,12,771
+Beta-strand,β 链,684,361,12,772
+Better than the Beatles Problem,比披头士更好难题,684,386,1,773
+Beyond-Rule-of-Five (bRo5),超五规则化学空间,684,411,2,774
+Bidirectional RNNs,双向循环网络,684,447,10,775
+Bimodal Distribution,双峰分布,684,485,4,776
+Binary Classification,二分类,684,510,5,777
+Binary Cross-Entropy (BCE) Loss,二元交叉熵,684,534,5,778
+Binding Box,对接搜索盒,684,571,9,779
+Binding Pocket,结合口袋,685,52,9,780
+Binding Pose,结合姿态,685,76,9,781
+Bioavailability,生物利用度,685,101,1,782
+Biologics,生物制品,685,213,1,783
+Bioisosteric Replacement,生物电子等排替换,685,238,1,784
+Biomarker Stratification,生物标志物分层,685,287,15,785
+BioNeMo,BioNeMo 平台,685,324,13,786
+Biosimilars,生物类似药,685,361,17,787
+Bleomycin-induced Pulmonary Fibrosis Model,博来霉素诱导的肺纤维化模型,685,398,13,788
+Blueprint Layer,工作流蓝图层,685,447,13,789
+Boltzmann-weighted Averaging,玻尔兹曼加权平均,685,485,6,790
+Bounding Box Method,包围盒法,686,52,4,791
+Breakthrough Therapy Designation,突破性疗法认定,686,126,17,792
+Bridging Nodes,桥接节点,686,200,15,793
+Brier Score (BS),Brier 分数,686,238,5,794
+Broyden-Fletcher-Goldfarb-Shanno (BFGS) Algorithm,BFGS 拟牛顿法,686,262,9,795
+Bulk RNA-seq,组织整体 RNA 测序,686,312,15,796
+Bystander Effects,旁观者效应,686,349,15,797
+Byte-Pair Encoding (BPE),字节对编码,686,386,10,798
+Caco-2 Monolayers,Caco-2 单层细胞模型,686,423,17,804
+Calibration,概率校准,686,460,5,805
+Calinski and Harabasz Index (CH Index),Calinski–Harabasz 指数,686,497,7,806
+Canonical SMILES,规范 SMILES,686,534,2,807
+CAR-T,嵌合抗原受体 T 细胞,686,559,15,808
+Catalytic Degradation,催化性降解,687,52,15,809
+Causative Treatment,病因治疗,687,101,17,810
+Cell Therapies,细胞治疗,687,151,15,811
+ChEMBL,ChEMBL 生物活性数据库,687,175,17,812
+Chemistry42,Chemistry42 生成化学平台,687,274,13,813
+Chirality,手性,687,299,1,814
+CITE-seq,转录本与表面蛋白联合测量,687,349,15,815
+Class Imbalance,类别不平衡,687,373,5,816
+Class-Balanced Loss,类别平衡损失,687,411,5,817
+Classification and Regression Trees (CART),分类与回归树,687,435,5,818
+Closed-loop Learning,闭环学习,687,472,13,819
+CLS Token Pooling,CLS 词元池化,687,510,12,820
+Cluster Centroid,簇质心,687,546,7,821
+Clustering,聚类,688,52,7,822
+Combination CRISPR Screens,组合 CRISPR 筛选,688,101,15,823
+Combinatorial Enumeration,组合枚举,688,139,7,824
+Combinatorial Library Design,组合库设计,688,175,7,825
+Complementarity-determining Regions (CDRs),互补决定区,688,200,12,826
+Complete Linkage,完全连接,688,238,7,827
+Compound,化合物,688,274,1,828
+Computational Graph,计算图,688,337,8,829
+Concordance Index (CI),一致性指数,688,373,11,830
+Conformation/Conformer,构象与构象异构体,688,423,6,831
+Conformational Entropy,构象熵,688,460,6,832
+Conformational Sampling,构象采样,688,497,6,833
+Constitutional Isomers,构造异构体,688,534,1,834
+Contact Map,接触图,688,571,11,835
+Continuous Automated Model EvaluatiOn (CAMEO),连续自动模型评估,689,52,12,836
+Convex Hull Method,凸包法,689,89,4,837
+Coordinate (COO) Format,坐标稀疏格式,689,114,11,838
+Cosine Decay,余弦衰减,689,151,8,839
+Cost Function,代价函数,689,175,3,840
+Cost-Sensitive Learning,代价敏感学习,689,188,5,841
+Covariate Shift,协变量偏移,689,213,4,842
+CPA (Compositional Perturbation Autoencoder),组合扰动自编码器,689,262,15,843
+CRISPRi,CRISPR 干扰,689,312,15,844
+Criterion,损失准则,689,337,8,845
+Critical Assessment of Structure Prediction (CASP),蛋白质结构预测关键评估,689,361,12,846
+Cross-attention,交叉注意力,689,411,12,847
+Cross-Entropy Loss,交叉熵损失,689,447,5,848
+Cryo-electron Microscopy (Cryo-EM),冷冻电镜,689,485,12,849
+Curse of Dimensionality,维度灾难,689,522,6,850
+Cyclic Peptides,环肽,689,559,15,851
+Cyclic Skeletons (CSKs),通用环骨架,690,52,7,852
+Cyclical Annealing,循环退火,690,89,10,853
+Cytochrome P450,细胞色素 P450,690,114,5,854
+Cytochrome P450 (CYP),细胞色素 P450 家族,690,126,5,855
+Cytochrome P450 Inhibition,CYP 酶抑制,690,200,5,856
+Cytoplasm,细胞质,690,238,15,857
+Cytotoxic Payload,细胞毒载荷,690,262,15,858
+CZ CELLxGENE,CELLxGENE 单细胞资源,690,287,15,859
+DAISY,DAISY 合成致死推断框架,690,312,15,865
+Dark Knowledge,暗知识,690,349,14,866
+Data Leakage,数据泄漏,690,386,3,867
+Data Set Augmentation,数据增强,690,522,5,868
+Data Snooping,反复窥探数据,691,52,3,869
+DataLoader,数据加载器,691,139,8,870
+Dataset,数据集对象,691,163,8,871
+Davies-Bouldin Index,Davies–Bouldin 指数,691,188,7,872
+Daylight Fingerprints,Daylight 路径指纹,691,225,2,873
+De Novo Design,从头设计,691,262,10,874
+De novo Prediction,从头结构预测,691,287,12,875
+Decision Boundary,决策边界,691,324,3,876
+Decision Trees,决策树,691,349,5,877
+Deep Docking,深度对接,691,386,9,878
+Deep Learning (DL),深度学习,691,423,8,879
+DeepWalk,图随机游走嵌入,691,447,15,880
+Dendrogram,树状图,691,485,7,881
+Dense Layer,全连接层,691,510,8,882
+Density Estimation,密度估计,691,534,7,883
+Design-Make-Test-Learn (DMTL) Cycle,设计–合成–测试–学习循环,692,52,13,884
+DiffDock,DiffDock 对接模型,692,101,13,885
+Differential Expression Score (DES),差异表达评分,692,139,15,886
+Diffusion Transformer (DiT),扩散 Transformer,692,175,12,887
+Dimensionality Reduction,降维,692,213,6,888
+Disability-adjusted Life Year (DALY),伤残调整生命年,692,250,15,889
+Dissimilarity-based Compound Selection (DBCS),基于相异性的化合物选择,692,287,7,890
+Dissociation Rate Constant (koff),解离速率常数,692,324,6,891
+Distance Geometry,距离几何,692,398,6,892
+Distribution,药物分布,692,435,1,893
+Disulfide Bridge,二硫键,692,460,12,894
+Divisive Hierarchical Clustering,分裂式层次聚类,692,485,7,895
+DNABERT,DNA 序列语言模型,692,522,13,896
+Docking,分子对接,692,559,9,897
+Dose-limiting Thrombocytopenia,剂量限制性血小板减少,693,52,15,898
+Dose-limiting Toxicities,剂量限制性毒性,693,89,17,899
+Dose-response Curve,剂量–反应曲线,693,114,7,900
+Driver Mutations,驱动突变,693,151,15,901
+Droplet-based scRNA-seq,液滴式单细胞 RNA 测序,693,188,15,902
+Dropout,随机失活,693,225,8,903
+Drug Repurposing,药物重定位,693,250,7,904
+Drug Repurposing Hub,药物重定位资源库,693,287,7,905
+Drug-Drug Interaction (DDI),药物相互作用,693,324,5,906
+Druggability,成药性,693,361,15,907
+Dual Forward Pass Architecture,双前向传播,693,398,14,908
+Dual-stream Architecture,双流架构,693,435,11,909
+Dying ReLU Problem,ReLU 神经元失活,693,485,8,910
+E(3)-equivariant GNNs,欧氏群等变图网络,693,522,11,916
+E3 Ligase,E3 泛素连接酶,693,559,15,917
+Early Recognition Problem,早期识别,694,52,8,918
+Early Stopping,早停,694,89,8,919
+Edge List Representation,边表表示,694,114,11,920
+Efficacy,最大效能,694,151,1,921
+Elastic Net,弹性网络,694,188,3,922
+Embedding Dimension,嵌入维数,694,213,12,923
+Empirical Scoring Method,经验打分法,694,250,9,924
+Energy Landscape,能量景观,694,287,12,925
+Enrichment Factor (EF),富集因子,694,324,8,926
+Ensemble Distillation,集成蒸馏,694,361,14,927
+Ensemble Learning,集成学习,694,386,5,928
+Entity Linking,实体链接,694,423,15,929
+Enzyme,酶,694,447,1,930
+Epigenomics,表观基因组学,694,460,15,931
+Epistemic Uncertainty,认知不确定性,694,497,9,932
+Epithelial-mesenchymal Transition (EMT),上皮间质转化,694,534,15,933
+Epoch,训练轮次,694,571,8,934
+Epidermal Growth Factor Receptor (EGFR),表皮生长因子受体,695,52,8,935
+eQTL Analysis,表达数量性状位点分析,695,89,15,936
+Equilibrium Dissociation Constant (KD),平衡解离常数,695,126,6,937
+Eroom's Law,反摩尔定律,695,188,1,938
+ETKDG (Experimental-Torsion Knowledge Distance Geometry),实验扭转角知识距离几何,695,299,6,939
+Euler-Maruyama Sampler,Euler–Maruyama 采样,695,386,12,940
+Evolutionary Scale Modeling (ESM),进化尺度建模,695,423,12,941
+Exon-inclusion ASOs,促进外显子纳入的反义寡核苷酸,695,472,15,942
+Exon-skipping ASOs,促进外显子跳跃的反义寡核苷酸,695,510,15,943
+Expected Calibration Error (ECE),期望校准误差,695,559,5,944
+Excretion,排泄,695,584,1,945
+Expected Improvement (EI),期望改进,696,52,9,946
+Exploding Gradients,梯度爆炸,696,89,10,947
+Exposure Bias,暴露偏差,696,126,10,948
+Extracellular Matrix (ECM) Remodeling,细胞外基质重塑,696,163,13,949
+False Negative (FN),假阴性,696,200,3,955
+False Positive (FP),假阳性,696,225,3,956
+False Positive Rate,假阳性率,696,250,5,957
+Fast Track Designation,快速通道认定,696,274,17,958
+Fast-acting Neurotransmitters,快速作用神经递质,696,337,8,959
+FASTA Format,FASTA 格式,696,386,12,960
+Feature Importance,特征重要性,696,411,5,961
+Feature Matching Loss,特征匹配损失,696,447,14,962
+Features,特征,696,485,3,963
+Federated Learning,联邦学习,696,522,13,964
+Feedforward Neural Network,前馈神经网络,696,559,8,965
+Fine-tuning,微调,697,52,12,966
+Fingerprints,分子指纹,697,89,2,967
+First-in-class Drug,同类首创药物,697,163,15,968
+Flow Matching,流匹配,697,238,16,969
+Folding Funnel,折叠漏斗,697,274,12,970
+Force Field,力场,697,312,6,971
+Force Field-based Scorers,基于力场的打分,697,349,9,972
+Forward Pass,前向计算,697,386,8,973
+Foundation Model Layer,基础模型层,697,411,13,974
+Foundation Models,基础模型,697,447,13,975
+Fragment Growing,片段生长,697,485,7,976
+Fragment Linking,片段连接,697,510,7,977
+Fragment Merging,片段合并,697,534,7,978
+Fragment-based Drug Discovery (FBDD),基于片段的药物发现,697,571,7,979
+Free Energy Perturbation (FEP),自由能微扰,698,52,9,980
+G-protein Coupled Receptors (GPCRs),G 蛋白偶联受体,698,101,8,986
+Gated Linear Unit (GLU),门控线性单元,698,151,12,987
+Gated Recurrent Units (GRU),门控循环单元,698,188,10,988
+Gaussian Neighborhood Function,高斯邻域函数,698,225,7,989
+Gaussian Processes (GPs),高斯过程,698,262,9,990
+GDT-TS (Global Distance Test – Total Score),全局距离测试总分,698,299,12,991
+GEARS,GEARS 扰动预测模型,698,337,15,992
+GELU,高斯误差线性单元,698,373,12,993
+Gene Co-expression Networks,基因共表达网络,698,411,15,994
+Gene Regulatory Networks,基因调控网络,698,447,15,995
+Gene Therapies,基因治疗,698,472,15,996
+Geneformer,Geneformer 转录组模型,698,510,15,997
+Generative Adversarial Networks (GANs),生成对抗网络,698,546,10,998
+Generative Modeling,生成建模,699,52,10,999
+Genetic Algorithms,遗传算法,699,89,10,1000
+Genotoxicity,遗传毒性,699,126,1,1001
+Gini Importance,基尼重要性,699,163,5,1002
+Gini Impurity,基尼不纯度,699,200,5,1003
+Global Attention,全局注意力,699,274,12,1004
+Global Interpretation,全局解释,699,312,5,1005
+Global Pooling,全局池化,699,349,11,1006
+Global Structure,整体结构,699,386,12,1007
+Gradient Boosting,梯度提升,699,411,6,1008
+Gradient Boosting Machines (GBMs),梯度提升机,699,447,6,1009
+Gradient Clipping,梯度裁剪,699,485,8,1010
+Gradient Descent,梯度下降,699,522,4,1011
+Graph Attention Network (GAT),图注意力网络,699,546,11,1012
+Graph Convolutional Network (GCN),图卷积网络,700,52,11,1013
+Graph Framework,图框架,700,89,7,1014
+Graph Isomorphism Network (GIN),图同构网络,700,126,11,1015
+Graph Neural Networks (GNN),图神经网络,700,163,11,1016
+Greedy Acquisition,贪心采集,700,200,9,1017
+Greedy Decoding,贪心解码,700,238,10,1018
+Hansch Equation,Hansch 方程,700,274,6,1024
+Hard Constraints,硬约束,700,299,13,1025
+Hard Labels,硬标签,700,324,14,1026
+Harmonic Sum,调和求和,700,349,15,1027
+Hashed fingerprints,哈希指纹,700,373,2,1028
+He Initialization,He 初始化,700,460,8,1029
+Hepatotoxicity,肝毒性,700,485,17,1030
+hERG Blocker,hERG 阻滞剂,700,510,3,1031
+hERG Channel Binding,hERG 通道结合,700,571,3,1032
+Heterobifunctional Molecule,异双功能分子,701,52,15,1033
+HHblits,HHblits 同源序列检索,701,89,11,1034
+HHfilter,HHfilter 序列比对过滤,701,126,11,1035
+Hidden Layer,隐藏层,701,151,8,1036
+Hidden State,隐藏状态,701,175,10,1037
+Hierarchical graph-to-graph (hgraph2graph),层次图到图模型,701,200,14,1038
+Hierarchical Variational Autoencoder (HierVAE),层次变分自编码器,701,238,14,1039
+High-throughput Screening (HTS),高通量筛选,701,274,7,1040
+Hill Coefficient,Hill 系数,701,312,7,1041
+Hill Equation,Hill 方程,701,337,7,1042
+Hinge Binder,铰链区结合配体,701,386,8,1043
+Hit Discovery,苗头发现,701,423,1,1044
+Homology Modeling,同源建模,701,472,12,1045
+Hubs,枢纽节点,701,510,15,1046
+Human Kinome,人类激酶组,701,546,8,1047
+Hydrophilic Residues,亲水残基,701,571,12,1048
+Hydrophobic Effect,疏水效应,702,52,12,1049
+Hyperparameter tuning,超参数调优,702,89,3,1050
+Hyperbolic Tangent (tanh),双曲正切,702,139,8,1051
+Ignorome,研究不足的基因集合,702,163,15,1057
+Implicit Solvent Models,隐式溶剂模型,702,200,6,1058
+Implicit Valence,隐式价态,702,238,2,1059
+inClinico,inClinico 临床预测平台,702,274,13,1060
+IND-enabling Studies,支持 IND 申报的研究,702,299,1,1061
+Inductive Bias,归纳偏置,702,337,10,1062
+InferenceWrapper,推理封装器,702,373,12,1063
+Information Bottleneck,信息瓶颈,702,411,12,1064
+Inhibition Constant (Ki),抑制常数,702,447,17,1065
+Inhibitor,抑制剂,702,497,1,1066
+Interaction Fingerprints,相互作用指纹,702,522,9,1067
+Interactome,互作组,702,559,15,1068
+International Chemical Identifier (InChI) Keys,标准 InChI 的散列键,703,52,4,1069
+Intercluster Distance,簇间距离,703,114,7,1070
+Invariant Point Attention (IPA),不变点注意力,703,151,12,1071
+Inverse-squares Construction,逆平方加权,703,188,15,1072
+Investigational New Drug (IND),研究性新药申请,703,225,1,1073
+Isomeric SMILES,异构 SMILES,703,274,1,1074
+Isotonic Regression,保序回归,703,299,5,1075
+Jaccard Distance,Jaccard 距离,703,337,2,1081
+Junction Tree Decomposition,联结树分解,703,373,14,1082
+Junction Tree Variational Autoencoder (JT-VAE),联结树变分自编码器,703,423,14,1083
+k-Fold Cross Validation,K 折交叉验证,703,460,3,1089
+K-means Clustering,K 均值聚类,703,571,7,1090
+Kennard-Stone Algorithm,Kennard–Stone 采样,704,52,6,1091
+Kernel Density Estimation (KDE),核密度估计,704,89,7,1092
+Kernel Function,核函数,704,126,3,1093
+KIBA Score,KIBA 综合活性分数,704,151,11,1094
+Kinome,激酶组,704,200,8,1095
+KL Annealing,KL 退火,704,238,10,1096
+Knowledge Distillation,知识蒸馏,704,262,14,1097
+Knowledge Graphs,知识图谱,704,299,15,1098
+Knowledge-based Scorers,知识型打分函数,704,337,9,1099
+Label Shift,标签偏移,704,373,5,1105
+Labels,标签,704,472,3,1106
+Lambda Schemes,炼金变换的 λ 调度,704,497,9,1107
+Latent Concatenation,潜向量拼接,704,546,10,1108
+Latent Distillation Loss,潜空间蒸馏损失,705,52,14,1109
+Layer Normalization,层归一化,705,89,8,1110
+LDDT-Cα,Cα 局部距离差异测试,705,126,12,1111
+Lead Identification,先导识别,705,163,1,1112
+Lead Optimization,先导优化,705,200,1,1113
+Leaky ReLU,带泄漏的 ReLU,705,238,8,1114
+Learning Rate,学习率,705,274,8,1115
+Learning Rate Scheduler,学习率调度器,705,299,8,1116
+Learning Routine,参数学习过程,705,324,3,1117
+Lentiviral Integration,慢病毒整合,705,349,15,1118
+Levenberg-Marquardt Algorithm,Levenberg–Marquardt 非线性最小二乘法,705,386,7,1119
+Levinthal's Paradox,利文索尔悖论,705,423,12,1120
+Ligand,配体,705,460,1,1121
+Ligand-gated Ion Channels (LGICs),配体门控离子通道,705,485,8,1122
+Ligand-receptor Analysis,配体–受体分析,705,522,15,1123
+Likelihood of Approval (LOA),获批概率,705,559,15,1124
+Linear Layer (Fully Connected Layer),线性层,706,52,8,1125
+Link Prediction,链路预测,706,76,15,1126
+Lipinski's Rule of Five,Lipinski 五规则,706,114,2,1127
+Liver Microsomes,肝微粒体,706,163,17,1128
+Local Distance Difference Test (LDDT),局部距离差异测试,706,200,12,1129
+Local Interpretation,局部解释,706,238,5,1130
+Local Structure,局部结构,706,262,12,1131
+Log-likelihood Ratio (LLR),对数似然比,706,299,12,1132
+Log-Odds,对数几率,706,337,5,1133
+Logistic Regression,逻辑回归,706,373,5,1134
+Logits,未归一化输出分数,706,423,5,1135
+LoRA (Low-Rank Adaptation),低秩适配,706,447,12,1136
+"Loss function, or error function",损失函数,706,485,3,1137
+LucaOne,LucaOne 生物序列模型,706,534,13,1138
+MACCS Keys,MACCS 结构键,706,559,2,1144
+Machine Learning (ML),机器学习,706,571,1,1145
+Macro Averaging,宏平均,707,52,5,1146
+Macrocycles,大环化合物,707,89,15,1147
+Manifold Assumption,流形假设,707,126,7,1148
+Manifold Learning,流形学习,707,163,7,1149
+Markush Structures,马库什结构,707,200,7,1150
+Masked Language Modeling (MLM),掩码语言建模,707,238,12,1151
+Mass Cytometry,质谱流式细胞术,707,274,15,1152
+Max Pooling,最大池化,707,312,11,1153
+Maximum Calibration Error (MCE),最大校准误差,707,337,5,1154
+Maximum Tolerated Dose (MTD),最大耐受剂量,707,361,17,1155
+MaxMin,最大化最小距离,707,398,7,1156
+MaxSum,最大化距离总和,707,423,7,1157
+MDTraj,分子动力学轨迹分析工具,707,447,9,1158
+Mean Absolute Error (MAE),平均绝对误差,707,472,4,1159
+Mean Pooling,均值池化,707,510,11,1160
+Mean Squared Error (MSE),均方误差,707,534,4,1161
+MegaMolBART,MegaMolBART 分子语言模型,707,571,13,1162
+Mendelian Randomization,孟德尔随机化,708,52,15,1163
+Message Passing,消息传递,708,89,11,1164
+Message Passing Neural Network (MPNN),消息传递神经网络,708,126,11,1165
+Metabolic Networks,代谢网络,708,163,15,1166
+Metabolism,代谢,708,200,1,1167
+Metabolomics,代谢组学,708,225,15,1168
+metapath2vec,元路径图嵌入,708,250,15,1169
+Metropolis Criterion,Metropolis 接受准则,708,287,9,1170
+Micro Averaging,微平均,708,337,5,1171
+MiniSom,MiniSom 自组织映射工具,708,373,7,1172
+mmCIF Format,大分子 CIF 格式,708,398,12,1173
+Model Capacity,模型容量,708,435,4,1174
+Model Compression,模型压缩,708,472,14,1175
+Model System,模式系统,708,510,6,1176
+Model-agnostic Interpretation,模型无关解释,708,546,6,1177
+ModelWrapper,模型封装器,709,52,12,1178
+Molecular Chaperones,分子伴侣,709,89,12,1179
+Molecular Dynamics (MD) Simulations,分子动力学模拟,709,126,1,1180
+Molecular Glues,分子胶,709,163,15,1181
+Molecular Graph,分子图,709,200,11,1182
+Molecular Weight,分子量,709,238,2,1183
+Molecule,分子,709,262,1,1184
+MolMIM,MolMIM 分子生成模型,709,337,13,1185
+MOLRL (Molecule Optimization with Latent Reinforcement Learning),分子潜空间强化学习优化,709,373,10,1186
+Molten Globule,熔融球状体,709,423,12,1187
+Momentum,动量,709,460,8,1188
+Monoclonal Antibody,单克隆抗体,709,497,15,1189
+Monte Carlo Dropout,蒙特卡洛随机失活,709,534,9,1190
+Morgan Fingerprints,Morgan 指纹,709,571,2,1191
+MOSES (MOlecular SEtS) Benchmark,MOSES 分子生成基准,710,52,10,1192
+Multi-fidelity Oracle,多保真度评估器,710,89,9,1193
+Multi-head Attention,多头注意力,710,126,12,1194
+Multi-Instance Learning (MIL),多示例学习,710,163,5,1195
+Multi-layer Perceptron (MLP),多层感知机,710,200,8,1196
+Multi-objective Optimization,多目标优化,710,238,13,1197
+Multiclass Classification,多类别分类,710,274,5,1198
+Multilabel Classification,多标签分类,710,312,5,1199
+Multimodal AI Systems,多模态 AI 系统,710,349,13,1200
+Multimodality,多模态,710,386,13,1201
+Multioutput Classification,多输出分类,710,411,5,1202
+Multiple Sequence Alignment (MSA),多序列比对,710,447,11,1203
+Mutual Exclusivity,互斥性,710,485,15,1204
+Named-entity Recognition (NER),命名实体识别,710,522,15,1210
+Natural Language Processing (NLP),自然语言处理,710,559,15,1211
+"Naturally derived drugs, or natural products",天然产物,711,52,1,1212
+Negative Sampling,负采样,711,114,15,1213
+Neosubstrate,新底物,711,139,15,1214
+Neural Belief Propagation,神经信念传播,711,175,11,1215
+Neural Network,神经网络,711,213,8,1216
+Neural Network Architecture,神经网络架构,711,238,8,1217
+New Molecular Entity (NME),新分子实体,711,262,1,1218
+NIM (NVIDIA Inference Microservices) Layer,NVIDIA 推理微服务层,711,299,13,1219
+NMR Spectroscopy,核磁共振谱,711,337,12,1220
+node2vec,带偏随机游走的图嵌入,711,373,15,1221
+Nonparametric Models,非参数模型,711,411,3,1222
+Nuclear Receptors,核受体,711,522,8,1223
+Odds Ratio,优势比,711,546,5,1229
+Off-label Prescribing,超说明书用药,712,52,17,1230
+Off-target Promiscuity,非特异脱靶作用,712,76,15,1231
+Off-tissue Toxicity,非目标组织毒性,712,114,15,1232
+Offline Knowledge Distillation,离线知识蒸馏,712,139,14,1233
+On-target Toxicity,在靶毒性,712,163,15,1234
+Oncogene Addiction,癌基因依赖,712,200,15,1235
+One-hot Encoding,独热编码,712,238,10,1236
+Online Knowledge Distillation,在线知识蒸馏,712,262,14,1237
+Ontology Mapping,本体映射,712,299,13,1238
+Optimization function,优化函数,712,337,3,1239
+Optimizer,优化器,712,411,8,1240
+Oracle,评估器或查询源,712,435,9,1241
+Oral Bioavailability,口服生物利用度,712,472,1,1242
+Ordinary Differential Equation (ODE),常微分方程,712,510,16,1243
+Orphan Drug,孤儿药,713,52,15,1244
+Out-of-Bag (OOB) Evaluation,袋外评估,713,139,5,1245
+Overall Survival (OS),总生存期,713,225,17,1246
+PAINS Filter,PAINS 过滤,713,262,2,1252
+Pair Representations,成对表示,713,287,12,1253
+Pan-cancer Analysis,泛癌分析,713,324,15,1254
+PandaOmics,PandaOmics 靶点分析平台,713,361,15,1255
+Parametric Models,参数模型,713,386,3,1256
+Partial Derivative Analysis,偏导数分析,713,485,6,1257
+Passenger Mutations,乘客突变,713,522,15,1258
+Pconsc4,Pconsc4 接触图预测模型,713,546,11,1259
+PDB Format,PDB 格式,713,571,12,1260
+PDBQT Format,PDBQT 格式,714,52,9,1261
+Pearson Correlation,皮尔逊相关系数,714,76,11,1262
+Peptide Bond,肽键,714,114,12,1263
+Perturb-seq,单细胞扰动测序,714,151,15,1264
+Perturbation Discrimination Score (PDS),扰动鉴别评分,714,188,15,1265
+Pharmacodynamics (PD),药效动力学,714,225,1,1266
+Pharmacokinetics (PK),药代动力学,714,262,1,1267
+Pharmacophore,药效团,714,287,7,1268
+Pharmacophoric Feature,药效团特征,714,312,7,1269
+Pharmacovigilance,药物警戒,714,349,17,1270
+Phase 0 Microdose Study,0 期微剂量研究,714,386,1,1271
+Phase I Likelihood of Approval,自 I 期起的获批概率,714,423,15,1272
+Phase II Attrition,II 期淘汰,714,460,15,1273
+Phenom-Beta,Phenom-Beta 表型模型,714,497,13,1274
+Phenotypic Screening,表型筛选,714,534,1,1275
+pIC50,半数抑制浓度的负对数,715,52,3,1276
+pKd,解离常数的负对数,715,139,11,1277
+Plate-based scRNA-seq,孔板式单细胞 RNA 测序,715,163,15,1278
+Platt Scaling,Platt 缩放,715,200,5,1279
+Polar Uncharged Residues,极性不带电残基,715,238,12,1280
+Polypharmacology,多靶点药理,715,274,15,1281
+Pooled CRISPR Screen,混池 CRISPR 筛选,715,312,15,1282
+Pose Evaluation,姿态评价,715,349,9,1283
+PoseBusters Benchmark,PoseBusters 结构合理性评测,715,373,16,1284
+Position Frequency Matrix (PFM),位置频率矩阵,715,411,11,1285
+Position Probability Matrix (PPM),位置概率矩阵,715,447,11,1286
+Position-Specific Scoring Matrix (PSSM),位置特异性评分矩阵,715,485,11,1287
+Positional Encoding,位置编码,715,522,12,1288
+Posterior Collapse,后验坍缩,715,559,10,1289
+Potency,效价,715,596,1,1290
+Pre-mRNA,信使 RNA 前体,716,52,15,1291
+Precision,精确率,716,89,5,1292
+Precision-Recall (PR) Curve,精确率–召回率曲线,716,163,5,1293
+Primary Protein Structure,蛋白质一级结构,716,200,12,1294
+Prion Diseases,朊病毒病,716,225,12,1295
+Priority Review,优先审评,716,262,17,1296
+Privileged Structures,优势结构,716,324,1,1297
+Probability of Improvement (PI),改进概率,716,460,9,1298
+ProCyon,ProCyon 多模态模型,716,497,13,1299
+Progression-free Survival (PFS),无进展生存期,716,534,17,1300
+Progressive Distillation,渐进蒸馏,716,571,14,1301
+Progressive Docking,渐进式对接,717,52,9,1302
+Protein Kinases,蛋白激酶,717,89,8,1303
+Protein Language Models (PLMs),蛋白质语言模型,717,126,12,1304
+Protein-protein Interaction (PPI) Networks,蛋白质互作网络,717,163,15,1305
+ProteinMPNN,ProteinMPNN 蛋白序列模型,717,200,16,1306
+Proteins,蛋白质,717,238,12,1307
+PROteolysis TArgeting Chimera (PROTAC),蛋白靶向降解嵌合体,717,361,15,1308
+Proteomics,蛋白质组学,717,411,15,1309
+ProtGPT2,ProtGPT2 蛋白语言模型,717,435,13,1310
+Proxy Oracle,代理评估器,717,460,9,1311
+Pseudo-labeling,伪标签,717,485,14,1312
+Pseudo-perplexity (PPPL),伪困惑度,717,510,12,1313
+QK Normalization,查询与键归一化,717,546,12,1319
+Quantitative Structure-Activity Relationship (QSAR),定量构效关系,718,52,6,1320
+Quantization,量化,718,89,14,1321
+Quantization Error,量化误差,718,126,7,1322
+Quantization-aware Training,量化感知训练,718,151,14,1323
+Quaternary Protein Structure,蛋白质四级结构,718,188,12,1324
+"Query, Key, and Value Matrices",查询、键和值矩阵,718,213,12,1325
+Ramachandran Plot,拉氏图,718,250,12,1331
+Random Forests,随机森林,718,287,5,1332
+Random Oversampling,随机过采样,718,337,5,1333
+Random Splitting,随机划分,718,361,3,1334
+Random Undersampling,随机欠采样,718,386,5,1335
+RDKit,RDKit 化学信息学工具,718,411,2,1336
+Recall,召回率,718,510,5,1337
+Receptor,受体,719,52,1,1338
+Reconstruction Loss,重构损失,719,76,10,1339
+ReduceLROnPlateau,平台期降低学习率,719,101,8,1340
+Reinforcement Learning (RL),强化学习,719,126,10,1341
+Relation Extraction (RE),关系抽取,719,175,15,1342
+Reliability Plots,可靠性图,719,200,5,1343
+ReLU (Rectified Linear Unit),修正线性单元,719,238,8,1344
+Reparameterization Trick,重参数化技巧,719,274,10,1345
+Representation Learning,表示学习,719,312,8,1346
+Reset Gate,重置门,719,423,10,1347
+Residual Connection,残差连接,719,447,12,1348
+Residuals,残差,719,485,4,1349
+Retrosynthesis,逆合成,719,510,1,1350
+Retrosynthetic Library Design,逆合成导向的库设计,719,546,7,1351
+RFdiffusion,RFdiffusion 结构生成模型,719,571,16,1352
+Ribosome,核糖体,720,52,12,1353
+RMSprop,均方根传播优化器,720,76,8,1354
+rm² Metric,预测回归一致性指标,720,101,11,1355
+RNA (Ribonucleic Acid),核糖核酸,720,139,6,1356
+RNA-induced Silencing Complex (RISC),RNA 诱导的沉默复合物,720,225,15,1357
+RNase H1 Cleavage,RNase H1 介导的切割,720,262,15,1358
+Root Mean Square Deviation (RMSD),均方根偏差,720,299,12,1359
+Root Mean Squared Calibration Error (RMSCE),均方根校准误差,720,337,5,1360
+Rotary Positional Encoding (RoPE),旋转位置编码,720,373,12,1361
+Rule of 3,片段三规则,720,411,7,1362
+Salt Bridges,盐桥,720,435,12,1368
+Sanitization,分子合理性检查,720,472,2,1369
+Scaffold,骨架,720,497,7,1370
+Scaffold Decoration,骨架修饰,720,534,7,1371
+Scaffold Hopping,骨架跃迁,720,559,7,1372
+Scaffold Split,骨架划分,721,52,4,1373
+Scaffold splitting,按骨架划分数据,721,151,4,1374
+Scaled Dot-product Attention,缩放点积注意力,721,250,12,1375
+scBERT,scBERT 单细胞模型,721,287,15,1376
+SCENIC / SCENIC+,SCENIC 调控网络推断,721,312,15,1377
+scFoundation,scFoundation 单细胞基础模型,721,361,15,1378
+scGen,scGen 单细胞扰动模型,721,386,15,1379
+scGPT,scGPT 单细胞模型,721,423,15,1380
+Scikit-Learn Estimator,scikit-learn 估计器,721,460,3,1381
+Scikit-Learn Transformer,scikit-learn 变换器,721,510,3,1382
+Secondary Protein Structure,蛋白质二级结构,722,52,12,1383
+Selectivity,选择性,722,89,1,1384
+Self-attention,自注意力,722,175,12,1385
+Self-Organizing Maps (SOMs),自组织映射,722,213,7,1386
+Self-supervised Learning,自监督学习,722,250,12,1387
+Sensitivity Analysis,敏感性分析,722,287,4,1388
+Sequence-based Virtual Screening,基于序列的虚拟筛选,722,324,2,1389
+Sequence-to-sequence (seq2seq),序列到序列,722,361,10,1390
+SGD,随机梯度下降,722,398,4,1391
+SHAP (Shapley Additive Explanations),SHAP 特征归因,722,435,6,1392
+Shapley Values,Shapley 值,722,472,6,1393
+Shrinkage,收缩,722,510,3,1394
+Sidechain (R-group),侧链或 R 基,722,546,7,1395
+Sigmoid (Logistic Function),逻辑函数,722,584,5,1396
+Sigmoid Function (Logistic Function),Sigmoid 函数,723,52,5,1397
+Signaling Networks,信号网络,723,89,15,1398
+Silhouette Coefficient,轮廓系数,723,126,7,1399
+Similarity Maps,相似性图,723,163,5,1400
+Similarity Searching,相似性检索,723,200,2,1401
+Single Linkage,单连接,723,225,7,1402
+Single-cell Mass Spectrometry,单细胞质谱,723,262,15,1403
+Single-cell RNA-sequencing (scRNA-seq),单细胞 RNA 测序,723,287,15,1404
+Sinusoidal Positional Encoding,正余弦位置编码,723,324,12,1405
+Skinny Labelling,适应症删减标签,723,361,17,1406
+Slow-acting Neurotransmitters,慢速作用神经递质,723,398,8,1407
+Small Interfering RNAs (siRNAs),小干扰 RNA,723,435,15,1408
+Smallest Set of Smallest Rings (SSSR),最小环集合,723,472,14,1409
+SMARTS,子结构查询语言 SMARTS,723,510,2,1410
+SMILES,分子线性表示 SMILES,724,52,1,1411
+Smiles Pair Encoding (SPE),SMILES 对编码,724,139,10,1412
+SMIRKS Notation,反应变换表示 SMIRKS,724,175,7,1413
+SO(3) Data Augmentation,三维旋转增广,724,200,12,1414
+Soft Labels,软标签,724,238,14,1415
+Soft Objectives,软目标,724,274,14,1416
+Softmax Function,Softmax 函数,724,312,5,1417
+Softmax Regression,多项逻辑回归,724,349,5,1418
+Somatic Whole-genome Sequencing,体细胞全基因组测序,724,386,15,1419
+Spatial Transcriptomics,空间转录组学,724,423,15,1420
+Specificity (True Negative Rate),特异度,724,460,5,1421
+Splice Switching,剪接转换,724,485,15,1422
+Standardization,分子标准化,725,52,3,1423
+State Dictionary,模型状态字典,725,175,11,1424
+Stereoisomers,立体异构体,725,200,1,1425
+Steric Blockage,空间阻挡,725,238,15,1426
+Steric Clash,位阻冲突,725,274,16,1427
+Stochastic Differential Equation (SDE),随机微分方程,725,312,12,1428
+Stochastic Gradient Boosting,随机梯度提升,725,349,6,1429
+Strained Structure,受张力构象,725,386,16,1430
+Stratified Sampling,分层抽样,725,411,3,1431
+Structural Alert,结构警报,725,447,2,1432
+Structural Keys,结构键,725,472,2,1433
+Structural Motifs,结构基序,726,52,14,1434
+Structure Data File (SDF),结构数据文件,726,89,2,1435
+Structure-based Virtual Screening (SBVS),基于结构的虚拟筛选,726,126,9,1436
+Subword-level Tokenization,子词分词,726,163,10,1437
+Superimposer,结构叠合工具,726,200,12,1438
+Supportive Treatment,支持治疗,726,238,17,1439
+Surface Plasmon Resonance (SPR),表面等离子体共振,726,274,6,1440
+Surrogate Model,代理模型,726,312,9,1441
+SwiGLU Activation,SwiGLU 激活,726,337,12,1442
+Symptomatic Treatment,对症治疗,726,373,17,1443
+SynLethDB,合成致死数据库,726,411,15,1444
+Synthesis on Demand (SoD) Libraries,按需合成库,726,447,2,1445
+Synthetic Accessibility,合成可及性,726,497,2,1446
+Synthetic Drugs,合成药物,727,52,1,1447
+Synthetic Lethality,合成致死,727,151,15,1448
+Synthetic Minority Oversampling Technique (SMOTE),合成少数类过采样,727,200,5,1449
+Tabula Sapiens,Tabula Sapiens 人体细胞图谱,727,238,15,1455
+Tanimoto Similarity,Tanimoto 相似度,727,262,2,1456
+Target Development Level (TDL) Classification,靶点开发成熟度分级,727,299,15,1457
+Target Identification,靶点识别,727,361,1,1458
+Target Validation,靶点验证,727,447,15,1459
+Targeted Protein Degradation (TPD),靶向蛋白降解,727,497,15,1460
+Task-specific Distillation,任务特异性蒸馏,727,546,14,1461
+Tautomerization,互变异构化,727,571,3,1462
+Tautomers,互变异构体,728,52,3,1463
+Taylor-Butina Clustering,Taylor–Butina 聚类,728,89,7,1464
+Teacher Forcing,教师强制,728,126,10,1465
+Temperature (softmax),Softmax 温度,728,163,14,1466
+Temperature Sampling,温度采样,728,200,10,1467
+Tensor,张量,728,238,8,1468
+Ternary Complex,三元复合物,728,274,15,1469
+Tertiary Protein Structure,蛋白质三级结构,728,324,12,1470
+Therapeutic Index,治疗指数,728,349,17,1471
+Thermodynamic Hypothesis,热力学假说,728,423,12,1472
+Threading Methods,折叠穿线法,728,460,12,1473
+TM-score,TM 结构相似度评分,728,497,12,1474
+Tokenization,分词,728,534,10,1475
+Topographic Error,拓扑误差,728,559,7,1476
+"Torsion Angles (φ, ψ)",主链二面角,729,52,12,1477
+Toxicity,毒性,729,89,1,1478
+Training,训练,729,114,8,1479
+Training Instance,训练实例,729,151,3,1480
+Transactivation Response (TAR),反式激活反应元件,729,175,6,1481
+TranscriptFormer,TranscriptFormer 转录组模型,729,200,15,1482
+Transcriptomics,转录组学,729,225,15,1483
+Transfer Learning,迁移学习,729,250,12,1484
+Transition State,过渡态,729,274,6,1485
+Translation Invariance,平移不变性,729,312,11,1486
+Tree Decomposition,树分解,729,349,14,1487
+Triangle Attention,三角注意力,729,386,12,1488
+True Negative (TN),真阴性,729,423,3,1489
+True Positive (TP),真阳性,729,435,3,1490
+"True Positive Rate (Sensitivity, Recall)",真阳性率,729,447,5,1491
+Tumor-agnostic Targeted Therapy,瘤种无关靶向治疗,729,472,15,1492
+Two-state Folder,二态折叠蛋白,729,510,12,1493
+Tyrosine Kinase Inhibitors (TKIs),酪氨酸激酶抑制剂,729,534,8,1494
+Tyrosine Kinase-linked Receptors (TKLRs),酪氨酸激酶相关受体,729,571,8,1495
+U.S. Food and Drug Administration (FDA),美国食品药品监督管理局,730,52,17,1501
+Ubiquitin-Proteasome System,泛素–蛋白酶体系统,730,139,15,1502
+Uncertainty Sampling,不确定性采样,730,175,9,1503
+Unidirectional Decoder,单向解码器,730,200,10,1504
+Universal Force Field (UFF),通用力场,730,238,6,1505
+Universal Manifold Approximation & Projection (UMAP),统一流形逼近与投影,730,262,7,1506
+Update Gate,更新门,730,337,10,1507
+USAN Stems,美国通用药名词干,730,373,1,1508
+Unified Distance Matrix (UMAT),统一距离矩阵,730,423,7,1509
+Utility Functions,效用函数,730,460,13,1510
+VAE-CYC (Variational Autoencoder with Cyclical Annealing),循环退火变分自编码器,730,510,10,1516
+Van der Waals Forces,范德华力,730,546,12,1517
+Vanishing Gradient Problem,梯度消失,731,52,10,1518
+Variational Autoencoder (VAE),变分自编码器,731,89,10,1519
+Virtual Screening (VS),虚拟筛选,731,139,2,1520
+Ward's Method,Ward 最小方差法,731,200,7,1526
+Weight Initialization,权重初始化,731,274,8,1527
+Williams Plot,Williams 图,731,299,6,1528
+Word Dropout,词元丢弃,731,337,10,1529
+X-ray Crystallography,X 射线晶体学,731,373,12,1535
+Xavier (Glorot) Initialization,Xavier 初始化,731,411,8,1536
+Xenobiotics,外源物,731,447,1,1537
+XGBoost,极端梯度提升,731,472,6,1538
+Youden's Index,约登指数,731,497,5,1544
+Zero-shot Inference,零样本推断,731,534,12,1550
+ZINC-15 Database,ZINC-15 化合物数据库,731,559,17,1551

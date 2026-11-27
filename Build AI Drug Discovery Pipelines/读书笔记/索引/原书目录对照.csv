@@ -1,0 +1,444 @@
+﻿原书节号,原书标题,起始PDF物理页,中文分卷及起始行,入口用途
+1,Chapter 1: The Drug Discovery Process,6,1 01_第01章_药物发现流程与AI价值全景.md L1,对应讲解位置
+1.1,1.1 The Challenge of Drug Discovery,7,1.1 01_第01章_药物发现流程与AI价值全景.md L22,对应讲解位置
+1.1.1,1.1.1 Needle in a Haystack,7,1.1.1 01_第01章_药物发现流程与AI价值全景.md L33,对应讲解位置
+1.1.2,1.1.2 Eroom’s Law,10,1.1.2 01_第01章_药物发现流程与AI价值全景.md L65；1.5 01_第01章_药物发现流程与AI价值全景.md L587,对应讲解位置
+1.1.3,1.1.3 The Regulatory Landscape,14,1.1.3 01_第01章_药物发现流程与AI价值全景.md L100,对应讲解位置
+1.2,1.2 The Language of Molecules,15,1.2 01_第01章_药物发现流程与AI价值全景.md L111,对应讲解位置
+1.2.1,1.2.1 What is a Molecule? The Joy of SMILES,15,1.2.1 01_第01章_药物发现流程与AI价值全景.md L115,对应讲解位置
+1.2.2,1.2.2 What is Machine Learning?,20,1.2.2 01_第01章_药物发现流程与AI价值全景.md L172,对应讲解位置
+1.2.3,1.2.3 An Example Application with USAN Stems & RDKit,24,1.2.3 01_第01章_药物发现流程与AI价值全景.md L203,对应讲解位置
+1.3,1.3 Deep Learning’s Value Proposition,32,1.3 01_第01章_药物发现流程与AI价值全景.md L435,对应讲解位置
+1.3.1,1.3.1 Virtual Screening & Property Prediction,33,1.3.1 01_第01章_药物发现流程与AI价值全景.md L439,对应讲解位置
+1.3.2,1.3.2 Generative Chemistry,36,1.3.2 01_第01章_药物发现流程与AI价值全景.md L455,对应讲解位置
+1.3.3,1.3.3 Chemical Reaction Prediction & Retrosynthesis,40,1.3.3 01_第01章_药物发现流程与AI价值全景.md L484,对应讲解位置
+1.3.4,1.3.4 Protein Folding & Simulations,40,1.3.4 01_第01章_药物发现流程与AI价值全景.md L493,对应讲解位置
+1.4,1.4 Introducing Drug Discovery,41,1.4 01_第01章_药物发现流程与AI价值全景.md L500,对应讲解位置
+1.4.1,1.4.1 Target Identification & Hit Discovery,42,1.4.1 01_第01章_药物发现流程与AI价值全景.md L511,对应讲解位置
+1.4.2,1.4.2 Lead Identification & Lead Optimization,44,1.4.2 01_第01章_药物发现流程与AI价值全景.md L526,对应讲解位置
+1.4.3,1.4.3 Drug Development,48,1.4.3 01_第01章_药物发现流程与AI价值全景.md L561,对应讲解位置
+1.5,1.5 Summary,49,1 01_第01章_药物发现流程与AI价值全景.md L1,对应讲解位置
+2,Chapter 2: Ligand-based Screening: Filtering & Similarity Searching,51,2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L1,对应讲解位置
+2.1,2.1 What is Virtual Screening?,52,2.1 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L17,对应讲解位置
+2.1.1,2.1.1 Virtual Screening Taxonomy,53,2.1.1 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L34,对应讲解位置
+2.1.2,2.1.2 Scenario: Hit Identification of Antimalarial Compounds,58,2.1.2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L78,对应讲解位置
+2.1.3,2.1.3 Strategy: Similarity Searching,59,2.1.3 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L92,对应讲解位置
+2.2,2.2 Loading a Virtual Screening Library,61,2.2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L113,对应讲解位置
+2.2.1,2.2.1 Understanding the Dataset as a Structure Data File,61,2.2.1 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L115,对应讲解位置
+2.2.2,2.2.2 Molecule Sanitization,65,2.2.2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L237；2.2.1 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L115,对应讲解位置
+2.2.3,2.2.3 Molecular Descriptors,66,2.2.3 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L255,对应讲解位置
+2.3,2.3 Compound Filters,69,2.3 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L307,对应讲解位置
+2.3.1,2.3.1 Property-based Filters,69,2.3.1 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L309,对应讲解位置
+2.3.2,2.3.2 Structure-based Filters,71,2.3.2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L374,对应讲解位置
+2.4,2.4 Fingerprints: Representing Molecules as Numbers,78,2.4 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L566,对应讲解位置
+2.4.1,2.4.1 Structural Keys,79,2.4.1 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L584,对应讲解位置
+2.4.2,2.4.2 Hashed Fingerprints,80,2.4.2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L600,对应讲解位置
+2.4.3,2.4.3 Fingerprinting our Library,85,2.4.3 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L660,对应讲解位置
+2.5,2.5 Similarity Searching,89,2.5 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L717,对应讲解位置
+2.5.1,2.5.1 Defining “Similarity”,89,2.5.1 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L719,对应讲解位置
+2.5.2,2.5.2 Searching against a Query,91,2.5.2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L763,对应讲解位置
+2.6,2.6 Summary,96,2.5.3 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L871,对应讲解位置
+3,Chapter 3: Ligand-based Screening: Machine Learning,98,3 03_第03章_基于配体的机器学习筛选与正则化调优.md L1,对应讲解位置
+3.1,3.1 Problem Understanding,101,3.1 03_第03章_基于配体的机器学习筛选与正则化调优.md L17,对应讲解位置
+3.1.1,3.1.1 Your Machine Learning Task,102,3.1.2 03_第03章_基于配体的机器学习筛选与正则化调优.md L41；3.1.3 03_第03章_基于配体的机器学习筛选与正则化调优.md L63,对应讲解位置
+3.2,"3.2 Data Acquisition, Exploration, & Curation",102,3.2 03_第03章_基于配体的机器学习筛选与正则化调优.md L75,对应讲解位置
+3.2.1,3.2.1 Loading and Exploring the hERG Blockers Dataset,103,3.2.1 03_第03章_基于配体的机器学习筛选与正则化调优.md L77,对应讲解位置
+3.2.2,3.2.2 Validating & Standardizing SMILES,107,3.2.2 03_第03章_基于配体的机器学习筛选与正则化调优.md L191,对应讲解位置
+3.2.3,3.2.3 Feature Generation & Exploration,111,3.2.3 03_第03章_基于配体的机器学习筛选与正则化调优.md L296,对应讲解位置
+3.3,3.3 Application of Linear Models,113,3.3 03_第03章_基于配体的机器学习筛选与正则化调优.md L330,对应讲解位置
+3.3.1,3.3.1 Learning from Data,113,3.3.1 03_第03章_基于配体的机器学习筛选与正则化调优.md L332,对应讲解位置
+3.3.2,3.3.2 Training our Linear Model,117,3.3.2 03_第03章_基于配体的机器学习筛选与正则化调优.md L365,对应讲解位置
+3.3.3,3.3.3 Evaluating our Model,121,3.3.3 03_第03章_基于配体的机器学习筛选与正则化调优.md L423,对应讲解位置
+3.4,3.4 Improving our Model,128,3.4 03_第03章_基于配体的机器学习筛选与正则化调优.md L515,对应讲解位置
+3.4.1,3.4.1 Regularization,128,3.4.1 03_第03章_基于配体的机器学习筛选与正则化调优.md L521,对应讲解位置
+3.4.2,3.4.2 Non-linear Transformation,130,3.4.2 03_第03章_基于配体的机器学习筛选与正则化调优.md L657,对应讲解位置
+3.4.3,3.4.3 Hyperparameter Tuning,132,3.4.3 03_第03章_基于配体的机器学习筛选与正则化调优.md L731,对应讲解位置
+3.4.4,3.4.4 Evaluating the Best Model,139,3.4.4 03_第03章_基于配体的机器学习筛选与正则化调优.md L913,对应讲解位置
+3.4.5,3.4.5 Saving and Applying our Model,144,3.4.5 03_第03章_基于配体的机器学习筛选与正则化调优.md L1038,对应讲解位置
+3.5,3.5 Summary,145,3 03_第03章_基于配体的机器学习筛选与正则化调优.md L1,对应讲解位置
+4,Chapter 4: Solubility Deep Dive with Linear Models,147,4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1,对应讲解位置
+4.1,4.1 Solubility with Linear Regression,148,4.1 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L17,对应讲解位置
+4.1.1,4.1.1 Load the Data,149,4.1.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L60,对应讲解位置
+4.1.2,4.1.2 Target Variable Distribution,150,4.1.3 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L190,对应讲解位置
+4.1.3,4.1.3 Feature Computation & Correlation,153,4.1.4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L233,对应讲解位置
+4.1.4,4.1.4 Linear Regression,159,4.1.6 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L391,对应讲解位置
+4.2,4.2 The Learning Algorithm,162,4.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L434,对应讲解位置
+4.2.1,4.2.1 Linear Models,163,4.2.1 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L436,对应讲解位置
+4.2.2,4.2.2 Ordinary Least Squares (OLS),164,4.2.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L457,对应讲解位置
+4.2.3,4.2.3 Gradient Descent,165,4.2.3 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L505；4.2.4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L555,对应讲解位置
+4.3,4.3 Touring Scikit-Learn Linear Models,169,4.3 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L617,对应讲解位置
+4.3.1,4.3.1 Defining a Benchmark,170,4.3.1 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L623,对应讲解位置
+4.3.2,4.3.2 Ridge Regression & Feature Selection,172,4.3.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L665,对应讲解位置
+4.3.3,4.3.3 Building a More Performant Model,176,4.3.3 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L778,对应讲解位置
+4.4,4.4 Bias-Variance Decomposition,181,4.4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L960,对应讲解位置
+4.4.1,4.4.1 A Case Study in Polynomials,182,4.4.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1012,对应讲解位置
+4.4.2,4.4.2 Learning Curves,184,4.4.3 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1036,对应讲解位置
+4.4.3,4.4.3 Validation Curves,185,4.4.4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1051,对应讲解位置
+4.5,4.5 Summary,187,4.6 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1480,对应讲解位置
+5,Chapter 5: Classification: Cytochrome P450 Inhibition,189,5 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L1,对应讲解位置
+5.1,5.1 Binary Classification of CYP3A4 Inhibition,190,5.1 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L17,对应讲解位置
+5.1.1,5.1.1 Logistic Regression in Theory,191,5.1.2 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L40,对应讲解位置
+5.1.2,5.1.2 Logistic Regression in Practice,192,5.1.3 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L82,对应讲解位置
+5.1.3,5.1.3 (Mis)calibration: Questioning Probabilistic Output Assumptions,194,5.1.4 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L144,对应讲解位置
+5.2,5.2 Tree-based Models,201,5.2 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L252,对应讲解位置
+5.2.1,5.2.1 Decision Trees,201,5.2.1 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L254,对应讲解位置
+5.2.2,5.2.2 Dealing with Data Set Imbalance,206,5.2.2 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L288,对应讲解位置
+5.3,5.3 Ensemble Learning: A Preview,212,5.3 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L353,对应讲解位置
+5.3.1,5.3.1 Decision Tree Bias-Variance Trade Offs,212,5.3.1 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L357,对应讲解位置
+5.3.2,5.3.2 Random Forests: A Strong Collective of Weak Decision Trees,213,5.3.2 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L375；5.3.3 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L445；5.3.4 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L489,对应讲解位置
+5.3.3,5.3.3 Multi-Instance Learning: Model-agnostic Ensemble Learning,221,5.3.5 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L623,对应讲解位置
+5.4,5.4 Multiclass & Multilabel Classification,223,5.4 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L637,对应讲解位置
+5.4.1,5.4.1 Multiclass Classification,224,5.4.1 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L641,对应讲解位置
+5.4.2,5.4.2 Multilabel Classification,224,5.4.2 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L657；5.4.3 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L726,对应讲解位置
+5.5,5.5 Summary,229,5 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L1,对应讲解位置
+6,Chapter 6: Case Study: Small Molecule Binding to an RNA Target,231,6 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L1,对应讲解位置
+6.1,6.1 Small Molecule Binding to an RNA Target,234,6.1 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L24,对应讲解位置
+6.1.1,6.1.1 The HIV-1 Transactivation Response (TAR) RNA Model System,234,6.1.1 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L26,对应讲解位置
+6.1.2,6.1.2 Structure: Computing Descriptors,235,6.1.2 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L53,对应讲解位置
+6.1.3,6.1.3 Activity: Experimentally Measuring Binding Profiles,246,6.1.3 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L259,对应讲解位置
+6.2,6.2 Representative Data Splitting & Dimensionality Reduction,249,6.2 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L287,对应讲解位置
+6.2.1,6.2.1 Data Refinement,250,6.2.1 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L291,对应讲解位置
+6.2.2,6.2.2 Representative Data Splitting: Kennard-Stone Algorithm,253,6.2.2 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L320,对应讲解位置
+6.2.3,6.2.3 Dimensionality Reduction: Principal Component Analysis,255,6.2.3 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L339,对应讲解位置
+6.3,6.3 QSAR Modeling: Mapping Descriptors to Measurements,262,6.3 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L473,对应讲解位置
+6.3.1,6.3.1 Exemplary QSAR Modeling Workflow,262,6.3.1 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L477；6.3.2 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L503,对应讲解位置
+6.3.2,6.3.2 QSAR Model Interpretation,268,6.3.3 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L520,对应讲解位置
+6.4,6.4 Gradient Boosting Machines,269,6.4 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L657,对应讲解位置
+6.4.1,6.4.1 Informing the RNA-Binding Chemical Space,270,6.4.1 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L661,对应讲解位置
+6.4.2,6.4.2 The XGBoost Magic Trick,272,6.4.2 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L676,对应讲解位置
+6.4.3,6.4.3 Model-agnostic Interpretation,276,6.4.3 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L717,对应讲解位置
+6.5,6.5 Summary,286,6 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L1,对应讲解位置
+7,"Chapter 7: Unsupervised Learning: Repurposing Drugs, Curating Compounds, & Screening Fragments",288,7 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L1,对应讲解位置
+7.1,7.1 Dimensionality Reduction: Drug Repurposing,290,7.1 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L23,对应讲解位置
+7.1.1,7.1.1 High Throughput Screening Data,292,7.1.1 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L25,对应讲解位置
+7.1.2,7.1.2 Self-Organizing Maps,294,7.1.2 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L113,对应讲解位置
+7.1.3,7.1.3 Drug Repurposing,301,7.1.3 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L214,对应讲解位置
+7.1.4,7.1.4 Universal Manifold Approximation & Projection (UMAP),304,7.1.4 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L229,对应讲解位置
+7.2,7.2 Clustering: Curating Diverse Compound Libraries,311,7.2 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L316,对应讲解位置
+7.2.1,7.2.1 Diversity and Focus,311,7.2.1 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L318,对应讲解位置
+7.2.2,7.2.2 Combinatorial Libraries,312,7.2.2 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L327,对应讲解位置
+7.2.3,7.2.3 Cluster-based Compound Selection,318,7.2.3 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L427,对应讲解位置
+7.2.4,7.2.4 Dissimilarity-based Compound Selection,331,7.2.4 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L559,对应讲解位置
+7.3,7.3 Density Estimation: Fragment-based Drug Discovery,332,7.3 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L567,对应讲解位置
+7.3.1,7.3.1 Fragment-based Drug Discovery,332,7.3.1 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L569,对应讲解位置
+7.3.2,7.3.2 Pharmacophore Modeling,333,7.3.2 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L597,对应讲解位置
+7.3.3,7.3.3 Density Estimation,336,7.3.3 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L614,对应讲解位置
+7.4,7.4 Summary,347,7 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L1,对应讲解位置
+8,Chapter 8: Introduction to Deep Learning,349,8 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L1,对应讲解位置
+8.1,8.1 Ligand-based VS with PyTorch,350,8.1 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L18,对应讲解位置
+8.1.1,8.1.1 Protein Kinases,351,8.1.1 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L24,对应讲解位置
+8.1.2,8.1.2 Our First PyTorch Model,356,8.1.2 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L79,对应讲解位置
+8.1.3,8.1.3 Enrichment Factors in Virtual Screening,373,8.1.3 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L294,对应讲解位置
+8.2,8.2 Neural Networks & PyTorch Mechanics,378,8.2 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L407,对应讲解位置
+8.2.1,8.2.1 Models as Computational Graphs,379,8.2.1 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L409,对应讲解位置
+8.2.2,8.2.2 Implementing a Neural Network,388,8.2.2 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L471,对应讲解位置
+8.2.3,8.2.3 Training & Applying our Neural Network,395,8.2.3 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L518,对应讲解位置
+8.3,8.3 Summary,402,8 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L1,对应讲解位置
+9,Chapter 9: Structure-based Drug Design with Active Learning,404,9 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L1,对应讲解位置
+9.1,9.1 Docking: A Core SBDD Technique,406,9.1 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L25,对应讲解位置
+9.1.1,9.1.1 Protein-Ligand Docking,406,9.1.1 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L27；9.1.2 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L40,对应讲解位置
+9.1.2,9.1.2 Minimal Protein-Ligand Docking Workflow,408,9.1.2 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L40；9.1.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L79,对应讲解位置
+9.1.3,9.1.3 Prepare the Protein & Ligand Structures,411,9.1.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L79,对应讲解位置
+9.1.4,9.1.4 Run A Docking Experiment,415,9.1.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L79；9.1.4 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L230,对应讲解位置
+9.1.5,9.1.5 Docking Validation & Interaction Fingerprints,421,9.1.4 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L230,对应讲解位置
+9.2,9.2 Active Learning for Hit Identification: Deep Docking,423,9.2 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L303,对应讲解位置
+9.2.1,9.2.1 Active Learning: Smart Choices with Limited Resources,425,9.2.1 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L305,对应讲解位置
+9.2.2,9.2.2 The Deep Learning Surrogate Model,428,9.2.2 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L316,对应讲解位置
+9.2.3,9.2.3 Training the Surrogate Model,430,9.2.2 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L316,对应讲解位置
+9.2.4,9.2.4 Initial Sampling,432,9.2.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L325,对应讲解位置
+9.2.5,9.2.5 Acquisition Functions for Active Learning,435,9.2.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L325,对应讲解位置
+9.2.6,9.2.6 The Oracle,438,9.2.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L325；9.2.4 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L571,对应讲解位置
+9.2.7,9.2.7 The Active Learning Loop,442,9.2.4 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L571；9.2.5 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L650,对应讲解位置
+9.3,9.3 Active Learning for Lead Optimization: Free Energy Perturbation Experiments,457,9.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L662,对应讲解位置
+9.3.1,9.3.1 The Role of Free Energy Calculations,457,9.3.1 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L666；9.3.2 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L794,对应讲解位置
+9.4,9.4 Summary,461,9 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L1,对应讲解位置
+10,Chapter 10: Generative Models for De Novo Design,463,10 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1,对应讲解位置
+10.1,10.1 The Quest for Designer Molecules,464,10.1 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L16,对应讲解位置
+10.1.1,10.1.1 The Challenge of Chemical Space,464,10.1.1 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L18,对应讲解位置
+10.1.2,10.1.2 Generative Models: A New Paradigm for Molecular Design,465,10.1.2 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L31,对应讲解位置
+10.1.3,10.1.3 Reinforcement Learning for Targeted Generation,466,10.1.3 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L47,对应讲解位置
+10.2,10.2 Building the World: Generative Models for Molecules,469,10.2 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L78,对应讲解位置
+10.2.1,10.2.1 Essential Properties of a Good Molecular Latent Space,469,10.2.1 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L82,对应讲解位置
+10.2.2,10.2.2 Learning to Compress and Recreate: The Autoencoder,470,10.2.2 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L99；10.2.3 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L185,对应讲解位置
+10.2.3,10.2.3 The Autoencoder Architecture,476,10.2.3 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L185,对应讲解位置
+10.2.4,10.2.4 Experiment on the MOSES Benchmark,485,10.2.4 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L510,对应讲解位置
+10.3,10.3 Creating a Continuous Chemical Universe: Variational Autoencoders,488,10.3 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L651,对应讲解位置
+10.4,10.4 Understanding Sequential Molecular Structure: Recurrent Neural Networks,490,10.4 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L805,对应讲解位置
+10.4.1,10.4.1 How RNNs Process Sequences,491,10.4.1 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L815,对应讲解位置
+10.4.2,10.4.2 Resolving Vanishing Gradients with Gated Recurrent Units,495,10.4.2 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L831,对应讲解位置
+10.4.3,10.4.3 Seq2Seq Architecture: Encoding and Decoding Molecules,500,10.4.3 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L905,对应讲解位置
+10.4.4,10.4.4 Revisiting Tokenization: Byte-Pair Encoding for Molecules,514,10.4.4 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L953,对应讲解位置
+10.4.5,10.4.5 Putting It All Together: VAE-CYC,515,10.4.5 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1119,对应讲解位置
+10.5,10.5 Summary,519,10.5 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1670,对应讲解位置
+11,Chapter 11: Graph Neural Networks for Predicting Drug-Target Affinity,521,11 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L1,对应讲解位置
+11.1,11.1 Challenges of Drug-Target Affinity Prediction,524,11.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L18,对应讲解位置
+11.1.1,11.1.1 Benchmarking Drug-Target Affinity,525,11.1.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L38；11.1.4 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L69；11.1.3 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L60,对应讲解位置
+11.1.2,11.1.2 Necessity for Better Molecular and Protein Representations,528,11.1.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L20,对应讲解位置
+11.2,11.2 Molecular Graph Construction,529,11.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L82,对应讲解位置
+11.2.1,11.2.1 Small Molecules as Molecular Graphs,529,11.2.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L84,对应讲解位置
+11.2.2,11.2.2 From SMILES to Molecular Graphs,531,11.2.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L94,对应讲解位置
+11.3,11.3 Proteins as Residue Interaction Graphs,535,11.3 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L155,对应讲解位置
+11.3.1,11.3.1 Contact Maps as Structure Representation,539,11.3.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L157；11.3.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L167,对应讲解位置
+11.3.2,11.3.2 Amino Acid Features and Position-Specific Scoring Matrices,543,11.3.3 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L178,对应讲解位置
+11.4,11.4 Graph Neural Network Foundations,552,11.4 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L289,对应讲解位置
+11.5,11.5 DualGraphDTA’s Dual-Stream Architecture,553,11.5 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L464,对应讲解位置
+11.5.1,11.5.1 The Overall Architecture,553,11.5.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L466,对应讲解位置
+11.5.2,11.5.2 Architectural Components and Information Flow,554,11.5.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L466,对应讲解位置
+11.5.3,11.5.3 Embedding Fusion and Prediction,556,11.5.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L466；11.5.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L476,对应讲解位置
+11.5.4,11.5.4 Alternative Architectures: GAT and GIN,558,11.4.4 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L336；11.4.5 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L360,对应讲解位置
+11.5.5,11.5.5 Graph Data Preparation & Abstraction with PyTorch Geometric,559,11.5.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L476,对应讲解位置
+11.5.6,11.5.6 Loss Function and Optimization,562,11.5.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L476；11.6.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L668,对应讲解位置
+11.6,11.6 Evaluating Drug-Target Interaction Models,563,11.6 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L666,对应讲解位置
+11.6.1,"11.6.1 Performance Comparison of GCN, GAT, and GIN",563,11.6.1 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L668,对应讲解位置
+11.6.2,11.6.2 Evaluating Pretrained Checkpoints,566,11.6.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L692,对应讲解位置
+11.7,11.7 Real-World Applications & Moving Beyond Topology,567,11.7 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L717,对应讲解位置
+11.8,11.8 Summary,569,11 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L1,对应讲解位置
+12,Chapter 12: Transformers for Protein Structure Prediction,571,12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1,对应讲解位置
+12.1,12.1 Conjoined Problems: Structure Prediction & Protein Design,573,12.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L36,对应讲解位置
+12.1.1,12.1.1 Protein Structure Essentials,575,12.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L72,对应讲解位置
+12.1.2,12.1.2 Why Protein Folding is a Hard Modeling Problem,579,12.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L116,对应讲解位置
+12.2,12.2 SimpleFold: An End-to-End Example,583,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250；12.16 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1270；12.4.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L156,对应讲解位置
+12.3,12.3 Protein Language Models,584,12.5 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L219,对应讲解位置
+12.3.1,12.3.1 Why Transformers? From Local to Global Attention,585,12.5.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L221；12.5.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L236,对应讲解位置
+12.3.2,12.3.2 The Encoder-Only Transformer Architecture,590,12.5.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L244；12.5.4 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L256,对应讲解位置
+12.3.3,12.3.3 Training a Small Protein Language Model,599,12.6 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L272,对应讲解位置
+12.3.4,12.3.4 Downstream Applications: Antibody Classification,604,12.7 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L558,对应讲解位置
+12.3.5,12.3.5 The Evolutionary Scale Modeling (ESM) Family of Models,614,12.8 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L603；12.9 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L681,对应讲解位置
+12.4,12.4 Summary,624,12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1,对应讲解位置
+13,Chapter 13: Multimodal AI Systems for End-to-End Drug Discovery,626,13 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L1,对应讲解位置
+13.1,13.1 From Components to Systems: The Integration Challenge,627,13.1 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L22,对应讲解位置
+13.1.1,13.1.1 The Evolution of AI-Driven Drug Discovery,628,13.1.1 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L36,对应讲解位置
+13.1.2,13.1.2 Defining Multimodal AI Systems,629,13.1.2 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L47,对应讲解位置
+13.2,13.2 Platform Architecture & Components,631,13.2 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L56,对应讲解位置
+13.2.1,13.2.1 Platform Overview,631,13.2.1 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L60,对应讲解位置
+13.2.2,13.2.2 Calling a NIM and Reading What Comes Back,642,13.2.2 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L105,对应讲解位置
+13.2.3,13.2.3 Integration Patterns Across Platforms,647,13.2.3 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L407,对应讲解位置
+13.2.4,13.2.4 Integrating Multimodal Representations,651,13.2.3 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L407,对应讲解位置
+13.3,13.3 End-to-End Workflows in Practice,654,13.3 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L427,对应讲解位置
+13.3.1,13.3.1 Case Study 1: Rentosertib for Idiopathic Pulmonary Fibrosis,654,13.3.1 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L429,对应讲解位置
+13.3.2,13.3.2 Case Study 2: Virtual Screening at Billion-Compound Scale,661,13.3.2 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L562,对应讲解位置
+13.3.3,13.3.3 Case Study 3: Protein Therapeutic Design - A Multi-Model Workflow,665,13.3.3 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L581,对应讲解位置
+13.4,13.4 Clinical Translation: Hype vs. Reality,670,13.4 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L595,对应讲解位置
+13.4.1,13.4.1 What AI Has Improved,671,13.4.1 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L597,对应讲解位置
+13.4.2,13.4.2 What AI Has Not Solved,672,13.4.1 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L597；13.4.2 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L602,对应讲解位置
+13.4.3,13.4.3 Current Limitations and Challenges,673,13.4.2 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L602,对应讲解位置
+13.4.4,13.4.4 Future Directions (2023-2030),675,13.4.3 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L611,对应讲解位置
+13.4.5,13.4.5 Final Comments,677,13.4.3 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L611,对应讲解位置
+13.5,13.5 Summary,678,13 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L1,对应讲解位置
+A,Appendix A. Glossary,680,17.4 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L696；17.2.1 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L195；17.2.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L248；17.2.3 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L266；17.2.4 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L292,主题词典，分卷有展开
+B,Appendix B. Chemical Data Repositories,732,17.1.1 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L12,对应讲解位置
+B.1,B.1 Bioactivity & Binding Affinity,733,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.2,B.2 Chemical Structure & Property Databases,736,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.3,B.3 Structural Biology,737,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.4,B.4 Ultra-Large Virtual Libraries,740,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.5,B.5 ML Benchmark Suites,741,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.6,B.6 Toxicity & Safety,744,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.7,B.7 Reaction & Synthesis,744,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.8,B.8 Specialized Modalities,745,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.9,B.9 Target Discovery & Systems Biology,746,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24,对应讲解位置
+B.10,B.10 Clinical & Pharmacovigilance,747,17.1.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L24；17.2.1 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L195,对应讲解位置
+B.11,B.11 Notes on Usage,747,17.1.3 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L74；17.1.4 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L182,对应讲解位置
+B.12,"B.12 Garbage In, Garbage Out",750,17.1.3 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L74,对应讲解位置
+B.13,B.13 Where to Look Next,751,17.1.4 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L182,对应讲解位置
+B.14,B.14 References,752,17.1.4 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L182,逐章书目
+C,"Appendix C. Knowledge Distillation: Shrinking Models for Efficient, Hierarchical Molecular Generation",753,14 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L1,对应讲解位置
+C.1,C.1 Generative Chemistry as a Motivating Use Case,754,14.1 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L24,对应讲解位置
+C.1.1,C.1.1 The Evolution of Molecular Generation,755,14.1.1 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L32,对应讲解位置
+C.1.2,C.1.2 Hierarchical Molecular Generation,756,14.1.2 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L79,对应讲解位置
+C.1.3,C.1.3 HierVAE Architecture for Hierarchical Molecular Generation,762,14.1.3 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L274,对应讲解位置
+C.1.4,C.1.4 Bridge to Knowledge Distillation,769,14.2.1 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L439,对应讲解位置
+C.2,C.2 Core Knowledge Distillation Concepts,770,14.2 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L437,对应讲解位置
+C.2.1,C.2.1 The Knowledge Distillation Paradigm,770,14.2.1 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L439,对应讲解位置
+C.2.2,C.2.2 Tapping into Dark Knowledge,772,14.2.2 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L454,对应讲解位置
+C.2.3,C.2.3 Controlling Information with Temperature,774,14.2.3 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L467,对应讲解位置
+C.2.4,C.2.4 Online vs. Offline Distillation,775,14.2.4 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L515,对应讲解位置
+C.2.5,C.2.5 Expanding the Dataset with Pseudo-Labeling,777,14.2.4 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L515,对应讲解位置
+C.3,C.3 Assembly: Putting it All Together,778,14.3 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L545,对应讲解位置
+C.3.1,C.3.1 Multi-component Distillation Loss,780,14.3.1 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L555,对应讲解位置
+C.3.2,C.3.2 Training Strategy: KL Annealing and the Dual Forward Pass,785,14.3.2 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L689,对应讲解位置
+C.3.3,C.3.3 Student Model Design: Balancing Compression and Capability,790,14.3.3 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L842,对应讲解位置
+C.3.4,C.3.4 End-to-end Knowledge Distillation,793,14.3.4 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L887,对应讲解位置
+C.3.5,"C.3.5 A Minimal, Runnable Distillation Example",796,14.3.4 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L887；14.3.5 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L1102,对应讲解位置
+C.3.6,C.3.6 Future Directions,799,14.3.6 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L1359,对应讲解位置
+C.4,C.4 Summary,800,14 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L1,对应讲解位置
+C.5,C.5 References,801,14 14_专题01_知识蒸馏与层次化分子生成HierVAE.md L1,逐章书目
+D,Appendix D. Technical Deep Dive into Protein Structure Prediction,803,12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1,对应讲解位置
+D.1,D.1 Protein Biophysics and Chemistry,803,12.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L72,对应讲解位置
+D.1.1,D.1.1 Amino Acid Chemistry,804,12.2.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L84,对应讲解位置
+D.1.2,D.1.2 Hydrogen Bonding Mechanics,804,12.2.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L97,对应讲解位置
+D.1.3,D.1.3 Torsion Angles and the Ramachandran Plot,805,12.2.4 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L104,对应讲解位置
+D.1.4,D.1.4 The Physics of Folding,807,12.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L116,对应讲解位置
+D.2,D.2 SimpleFold End-to-End Example Details,812,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+D.2.1,D.2.1 Protein Representation Formats,812,12.4.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L151,对应讲解位置
+D.2.2,D.2.2 Stage 1: Configuration,813,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+D.2.3,D.2.3 Stage 2: Loading Pretrained Models,815,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+D.2.4,D.2.4 Stage 3: Inference Pipeline,816,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+D.2.5,D.2.5 Stage 5: Executing Protein Structure Prediction,816,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+D.2.6,D.2.6 Alignment-based Validation,818,12.4.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L156,对应讲解位置
+D.2.7,"D.2.7 Metrics, Metrics, Metrics",819,12.4.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L156,对应讲解位置
+D.2.8,D.2.8 Understanding CAMEO and CASP Benchmarks,819,12.4.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L211,对应讲解位置
+D.3,D.3 Training Protein Language Models,821,12.6 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L272,对应讲解位置
+D.3.1,D.3.1 Tokenization: Converting Proteins to Numbers,821,12.6.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L274,对应讲解位置
+D.3.2,D.3.2 Scaled Dot-Product Attention,823,12.5.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L244,对应讲解位置
+D.3.3,D.3.3 Encoding Position Information,825,12.5.4 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L256,对应讲解位置
+D.3.4,D.3.4 Encoder Layer: Attention + Feed-Forward,827,12.5.4 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L256；12.6.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L274,对应讲解位置
+D.3.5,D.3.5 Training our Protein Language Model,831,12.6.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L449；12.6.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L545,对应讲解位置
+D.3.6,D.3.6 When to Train Your Own Model,840,12.8.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L668,对应讲解位置
+D.4,D.4 ESM-2 Case Study: Predicting Mutation Effects,841,12.9 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L681,对应讲解位置
+D.5,D.5 Advanced SimpleFold Architecture,843,12.10 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L763,对应讲解位置
+D.5.1,D.5.1 Invoking the Bitter Lesson in Structural Biology,845,12.10.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L778,对应讲解位置
+D.5.2,D.5.2 Flow Matching: From Noise to Native Structure,850,12.11 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L791,对应讲解位置
+D.6,D.6 Timestep Conditioning with Diffusion Transformer Blocks,855,12.12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L813,对应讲解位置
+D.6.1,D.6.1 SwiGLU Activation Functions,857,12.12.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L820,对应讲解位置
+D.6.2,D.6.2 Rotary Position Embeddings,860,12.12.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L831,对应讲解位置
+D.6.3,D.6.3 QK Normalization,863,12.12.4 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L837,对应讲解位置
+D.6.4,D.6.4 Diffusion Transformer (DiT) Blocks,865,12.12.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L815；12.13 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L842,对应讲解位置
+D.7,D.7 Deconstructing SimpleFold: Encoder-Trunk-Decoder,867,12.13 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L842,对应讲解位置
+D.7.1,D.7.1 Atom Encoder: Input Representations and Embeddings,871,12.13.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L844,对应讲解位置
+D.7.2,D.7.2 Residue Trunk: Global Attention,875,12.13.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L865,对应讲解位置
+D.7.3,D.7.3 Atom Decoder: Structure Prediction,878,12.13.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L865,对应讲解位置
+D.7.4,D.7.4 Architecture Summary,880,12.13 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L842,对应讲解位置
+D.8,"D.8 Additional Details on Training, Sampling, & Inference",883,12.14 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1126,对应讲解位置
+D.8.1,D.8.1 Training Objective,883,12.14.1 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1128,对应讲解位置
+D.8.2,D.8.2 Timestep Resampling & Training Procedure,885,12.14.2 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1135,对应讲解位置
+D.9,D.9 Sampling and Inference,890,12.14.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1144；12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+D.10,D.10 The Modern Structure-Prediction Landscape,895,12.17 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1304,对应讲解位置
+D.10.1,D.10.1 Diffusion Models in Structural Biology,895,12.17 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1304,对应讲解位置
+D.10.2,D.10.2 AlphaFold3 and All-Atom Prediction,896,12.17 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1304,对应讲解位置
+D.10.3,D.10.3 Open Models: Boltz-1 and Boltz-2,896,12.17 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1304,对应讲解位置
+D.10.4,D.10.4 Generative Design and Where the Field Is Going,897,12.17 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1304,对应讲解位置
+D.11,D.11 References,897,12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1,逐章书目
+E,Appendix E. Extended Technical Material,900,3 03_第03章_基于配体的机器学习筛选与正则化调优.md L1；4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1；9 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L1；10 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1；11 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L1；12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1,对应讲解位置
+E.1,E.1 Extended Regularization and Hyperparameter Tuning (Ch 3),900,3.4 03_第03章_基于配体的机器学习筛选与正则化调优.md L515,对应讲解位置
+E.1.1,E.1.1 Learning from Data,900,3.3.1 03_第03章_基于配体的机器学习筛选与正则化调优.md L332,对应讲解位置
+E.1.2,E.1.2 Detailed Regularization Analysis,903,3.4.1 03_第03章_基于配体的机器学习筛选与正则化调优.md L521；3.4.3 03_第03章_基于配体的机器学习筛选与正则化调优.md L731,对应讲解位置
+E.2,E.2 Gradient Descent Derivation and Scikit-Learn Linear Model Tour (Chapter 4),906,4.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L434,对应讲解位置
+E.2.1,E.2.1 OLS Derivation and Gradient Descent Walkthrough,906,4.2.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L457；4.2.3 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L505,对应讲解位置
+E.2.2,E.2.2 Extended Scikit-Learn Linear Model Tour,910,4.3.2 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L665；4.3.3 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L778,对应讲解位置
+E.3,E.3 Deep Docking Complete Implementation (Chapter 9),914,9.1 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L25,对应讲解位置
+E.3.1,E.3.1 Prepare the Protein & Ligand Structures,914,9.1.3 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L79,对应讲解位置
+E.3.2,E.3.2 Docking Validation & Interaction Fingerprints,921,9.1.4 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L230,对应讲解位置
+E.4,E.4 Creating a Continuous Chemical Universe: Variational Autoencoders (Chapter 10),928,10.3 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L651,对应讲解位置
+E.4.1,E.4.1 The Variational Autoencoder,928,10.3.1 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L653；10.3.2 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L676；10.3.3 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L762,对应讲解位置
+E.4.2,E.4.2 Posterior Collapse and Cyclic VAE,935,10.3.4 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L774,对应讲解位置
+E.4.3,E.4.3 Monitoring Metrics,940,10.4.5 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1119；10.2.4 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L510,对应讲解位置
+E.4.4,E.4.4 Training & Evaluating VAE-CYC,941,10.4.5 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1119,对应讲解位置
+E.5,E.5 Graph Neural Network Foundations (Chapter 11),948,11.4 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L289,对应讲解位置
+E.5.1,E.5.1 The Engine of GNNs: Message Passing,949,11.4.2 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L301,对应讲解位置
+E.5.2,E.5.2 Graph Convolutional Networks,953,11.4.3 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L326,对应讲解位置
+E.5.3,E.5.3 Graph Attention Networks (GATs),954,11.4.4 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L336,对应讲解位置
+E.5.4,E.5.4 Graph Isomorphism Networks (GINs),959,11.4.5 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L360,对应讲解位置
+E.5.5,E.5.5 Graph-level Pooling for Molecular Representations,961,11.4.6 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L373,对应讲解位置
+E.5.6,E.5.6 Challenges in Deep GNNs,963,11.4.7 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L446,对应讲解位置
+E.6,E.6 SimpleFold: An End-to-End Example (Chapter 12),965,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+E.6.1,E.6.1 Stage 1: Configuration,965,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+E.6.2,E.6.2 Stage 2: Loading Pretrained Models,966,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+E.6.3,E.6.3 Stage 3: Inference Pipeline,966,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+E.6.4,E.6.4 Stage 4: Flow Matching,967,12.11 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L791；12.14.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1144,对应讲解位置
+E.6.5,E.6.5 Stage 5: From Sequence to Structure,969,12.15 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1250,对应讲解位置
+E.6.6,E.6.6 Comparing Approaches: PLM-Based vs. MSA-Based,974,12.16 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1270,对应讲解位置
+E.6.7,E.6.7 Retrospective,976,12.16.3 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1294,对应讲解位置
+F,Appendix F. Chapter References,978,1 01_第01章_药物发现流程与AI价值全景.md L1；2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L1；3 03_第03章_基于配体的机器学习筛选与正则化调优.md L1；4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1；5 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L1；6 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L1；7 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L1；8 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L1；9 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L1；10 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1；11 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L1；12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1；13 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L1,逐章书目
+F.1,F.1 Chapter 1 References,978,1 01_第01章_药物发现流程与AI价值全景.md L1,逐章书目
+F.2,F.2 Chapter 2 References,979,2 02_第02章_基于配体的虚拟筛选_分子过滤与相似性搜索.md L1,逐章书目
+F.3,F.3 Chapter 3 References,980,3 03_第03章_基于配体的机器学习筛选与正则化调优.md L1,逐章书目
+F.4,F.4 Chapter 4 References,981,4 04_第04章_水溶性预测深度剖析与线性模型数学原理.md L1,逐章书目
+F.5,F.5 Chapter 5 References,982,5 05_第05章_分类模型与细胞色素P450代谢抑制预测.md L1,逐章书目
+F.6,F.6 Chapter 6 References,982,6 06_第06章_实战案例_靶向RNA的小分子结合动力学与可解释QSAR.md L1,逐章书目
+F.7,F.7 Chapter 7 References,984,7 07_第07章_无监督学习_老药新用_化合物库构建与片段筛选.md L1,逐章书目
+F.8,F.8 Chapter 8 References,985,8 08_第08章_深度学习导论与PyTorch激酶虚拟筛选.md L1,逐章书目
+F.9,F.9 Chapter 9 References,985,9 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L1,逐章书目
+F.10,F.10 Chapter 10 References,986,10 10_第10章_从头分子设计的深度生成模型_AE_VAE与循环退火.md L1,逐章书目
+F.11,F.11 Chapter 11 References,987,11 11_第11章_图神经网络与药物靶点亲和力预测DualGraphDTA.md L1,逐章书目
+F.12,F.12 Chapter 12 References,989,12 12_第12章_蛋白质结构预测中的Transformer_PLM与SimpleFold全解.md L1,逐章书目
+F.13,F.13 Chapter 13 References,990,13 13_第13章_端到端多模态AI药物发现系统与临床转化实战.md L1,逐章书目
+G,Appendix G. Chapter Exercises,993,17.3.1 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L317,习题及解题
+G.1,G.1 Chapter 1 Exercises,994,17.3.1 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L317,习题及解题
+G.2,G.2 Chapter 2 Exercises,997,17.3.2 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L343,习题及解题
+G.3,G.3 Chapter 3 Exercises,1000,17.3.3 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L366,习题及解题
+G.4,G.4 Chapter 4 Exercises,1003,17.3.4 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L389,习题及解题
+G.5,G.5 Chapter 5 Exercises,1005,17.3.5 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L411,习题及解题
+G.6,G.6 Chapter 6 Exercises,1007,17.3.6 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L431,习题及解题
+G.7,G.7 Chapter 7 Exercises,1009,17.3.7 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L451,习题及解题
+G.8,G.8 Chapter 8 Exercises,1012,17.3.8 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L477,习题及解题
+G.9,G.9 Chapter 9 Exercises,1015,17.3.9 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L507,习题及解题
+G.10,G.10 Chapter 10 Exercises,1018,17.3.10 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L537,习题及解题
+G.11,G.11 Chapter 11 Exercises,1021,17.3.11 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L565,习题及解题
+G.12,G.12 Chapter 12 Exercises,1025,17.3.12 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L591,习题及解题
+G.13,G.13 Chapter 13 Exercises,1028,17.3.13 17_专题04_核心术语词典_化学与生物数据库全景与实战习题精解.md L619,习题及解题
+H,Appendix H. Computational Drug Target Discovery,1034,15 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1,对应讲解位置
+H.1,H.1 Why Target Discovery Decides Phase II Outcomes,1035,15.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L23,对应讲解位置
+H.1.1,H.1.1 The Cost of Being Wrong at Target Selection,1036,15.1.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L37,对应讲解位置
+H.1.2,H.1.2 Five criteria a target has to satisfy,1038,15.1.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L56,对应讲解位置
+H.1.3,H.1.3 Where ML helps,1039,15.1.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L70,对应讲解位置
+H.2,H.2 Target-disease evidence and the omics stack,1041,15.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L84,对应讲解位置
+H.2.1,H.2.1 The four-part evidence argument,1041,15.2.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L93,对应讲解位置
+H.2.2,H.2.2 Two frameworks: 5R and GOT-IT,1042,15.2.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L93,对应讲解位置
+H.2.3,H.2.3 Four distinctions inside target-disease linkage,1043,15.2.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L110,对应讲解位置
+H.2.4,H.2.4 The omics stack as target-disease evidence,1046,15.2.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L121；15.2.4 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L136,对应讲解位置
+H.2.5,"H.2.5 Networks, knowledge graphs, and the Open Targets platform",1049,15.2.5 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L180,对应讲解位置
+H.3,H.3 Druggability and modality choice,1051,15.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L407,对应讲解位置
+H.3.1,"H.3.1 What ""druggable"" means",1053,15.3.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L422,对应讲解位置
+H.3.2,H.3.2 Structure prediction and the 2020 / 2024 inflections,1055,15.3.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L422,对应讲解位置
+H.3.3,"H.3.3 Beyond small molecules, modality choice as a first-class question",1056,15.3.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L438,对应讲解位置
+H.3.4,H.3.4 The TDL classification and the ignorome,1059,15.3.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L536,对应讲解位置
+H.4,H.4 Tissue specificity as a safety filter,1061,15.4 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L553,对应讲解位置
+H.4.1,H.4.1 GTEx and the Human Protein Atlas,1063,15.4.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L572,对应讲解位置
+H.4.2,H.4.2 The species-conservation problem,1064,15.4.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L667,对应讲解位置
+H.4.3,H.4.3 Single-cell and why bulk is not enough,1065,15.4.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L667,对应讲解位置
+H.4.4,"H.4.4 A worked counter-example, NTRK fusion-driven cancer",1066,15.4.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L667,对应讲解位置
+H.4.5,H.4.5 Cross-modal tissue safety,1067,15.4.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L675,对应讲解位置
+H.5,H.5 Likelihood of approval and therapeutic area,1069,15.5 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L691,对应讲解位置
+H.5.1,H.5.1 The crowded-versus-abandoned map of therapeutic areas,1069,15.5.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L699,对应讲解位置
+H.5.2,H.5.2 Biomarker stratification and the 2× LOA effect,1071,15.5.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L714,对应讲解位置
+H.5.3,H.5.3 Indication prioritization,1073,15.5.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L732,对应讲解位置
+H.6,H.6 Target novelty and drug repurposing,1074,15.6 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L743,对应讲解位置
+H.6.1,H.6.1 Two kinds of novelty (Agarwal versus the TDL pyramid),1075,15.6.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L747,对应讲解位置
+H.6.2,H.6.2 Quantifying novelty with NLP,1077,15.6.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L760,对应讲解位置
+H.6.3,H.6.3 Drug repurposing as the opposite axis,1078,15.6.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L771,对应讲解位置
+H.6.4,H.6.4 Three computational families for repurposing,1079,15.6.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L771,对应讲解位置
+H.6.5,"H.6.5 Worked example, network-based SARS-CoV-2 repurposing",1080,15.6.4 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L786,对应讲解位置
+H.6.6,H.6.6 NTRK as the novelty half-life case,1082,15.6.4 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L786,对应讲解位置
+H.7,H.7 Knowledge graphs and network medicine,1084,15.7 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L871,对应讲解位置
+H.7.1,H.7.1 Five flavors of biological network,1085,15.7.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L877,对应讲解位置
+H.7.2,H.7.2 What a biomedical knowledge graph actually is,1086,15.7.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L877；15.7.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L898,对应讲解位置
+H.7.3,"H.7.3 Worked example, the rentosertib target-discovery arc",1091,15.7.4 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1066,对应讲解位置
+H.8,H.8 Synthetic lethality and combination targets,1095,15.8 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1080,对应讲解位置
+H.8.1,"H.8.1 What synthetic lethality is, exactly",1095,15.8.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1084,对应讲解位置
+H.8.2,H.8.2 The target-target problem,1097,15.8.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1084；15.8.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1127,对应讲解位置
+H.8.3,"H.8.3 Method one, CRISPR screens",1097,15.8.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1103,对应讲解位置
+H.8.4,"H.8.4 Method two, computational prediction",1100,15.8.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1127,对应讲解位置
+H.8.5,H.8.5 Drug synergy and the molecule-pair problem,1103,15.8.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1127,对应讲解位置
+H.8.6,H.8.6 Active learning at the screening front,1104,15.8.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1127；9.2.1 09_第09章_基于结构的药物设计_分子对接与主动学习DeepDocking.md L305,对应讲解位置
+H.8.7,H.8.7 Where caution is warranted,1105,15.8.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1127,对应讲解位置
+H.9,H.9 Virtual cells and perturbation models,1105,15.9 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1275,对应讲解位置
+H.9.1,H.9.1 Why this is computationally serious in 2026,1106,15.9.1 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1282,对应讲解位置
+H.9.2,H.9.2 What a virtual cell actually predicts,1107,15.9.2 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1300,对应讲解位置
+H.9.3,H.9.3 How virtual cells change target discovery,1111,15.9.3 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1449；15.9.4 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1461,对应讲解位置
+H.10,H.10 Summary,1113,15.10 15_专题02_计算药物靶点发现_多组学_知识图谱_合成致死与虚拟细胞.md L1471,对应讲解位置
+I,"Appendix I. Diffusion & Flow Matching with FlowMol3, DiffSBDD, RFdiffusion, & Boltz-2",1115,16 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L1,对应讲解位置
+I.1,I.1 From Latent Spaces to Noise,1116,16.1 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L21,对应讲解位置
+I.2,I.2 Diffusion: Learning to Reverse Noise,1118,16.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L49,对应讲解位置
+I.2.1,I.2.1 The Forward Process: Dissolving Structure into Noise,1118,16.2.1 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L53,对应讲解位置
+I.2.2,I.2.2 The Reverse Process: Learning to Denoise,1120,16.2.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L67,对应讲解位置
+I.2.3,I.2.3 Training the Denoiser,1121,16.2.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L67,对应讲解位置
+I.2.4,"I.2.4 Sampling, with a catch",1123,16.2.3 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L79,对应讲解位置
+I.3,I.3 Flow Matching: From Noise to Data,1124,16.3 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L91,对应讲解位置
+I.3.1,I.3.1 From Stochastic Reversal to a Learned Velocity Field,1125,16.3.1 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L93,对应讲解位置
+I.3.2,I.3.2 The Conditional Flow Matching Objective,1126,16.3.1 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L93,对应讲解位置
+I.3.3,I.3.3 ODE Sampling: Following the Current,1129,16.3.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L228,对应讲解位置
+I.4,I.4 Generating real 3D molecules with FlowMol3,1134,16.4 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L258,对应讲解位置
+I.4.1,I.4.1 Multi-modal Flow Matching,1134,16.4.1 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L260,对应讲解位置
+I.4.2,I.4.2 Loading and Sampling from a Pretrained Model,1136,16.4.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L283,对应讲解位置
+I.4.3,"I.4.3 Validity, QED, and synthetic accessibility",1137,16.4.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L283,对应讲解位置
+I.4.4,I.4.4 Validity plateaus by fifty steps,1139,16.4.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L283,对应讲解位置
+I.5,I.5 Structure-based Design: Generating inside the Pocket (DiffSBDD),1140,16.5 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L370,对应讲解位置
+I.5.1,I.5.1 Pocket-conditioned Diffusion,1141,16.5.1 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L372,对应讲解位置
+I.5.2,I.5.2 Generating ligands in the adenosine A2A receptor (3RFM),1142,16.5.1 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L372,对应讲解位置
+I.5.3,"I.5.3 Profiling the ligands: drug-like, synthesizable, and novel?",1145,16.5.2 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L381,对应讲解位置
+I.5.4,"I.5.4 One checkpoint, many tasks: optimizing QED without retraining",1147,16.5.3 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L396,对应讲解位置
+I.5.5,I.5.5 Keeping a scaffold: inpainting,1149,16.5.3 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L396,对应讲解位置
+I.6,I.6 RFdiffusion: Two directions of SBDD,1154,16.6 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L522,对应讲解位置
+I.7,I.7 From generation to triage: Boltz-2 as a connector,1159,16.7 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L549,对应讲解位置
+I.8,I.8 Summary,1166,16 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L1,对应讲解位置
+I.9,I.9 References,1166,16 16_专题03_3D扩散模型与流匹配_FlowMol3_DiffSBDD_RFdiffusion与Boltz2.md L1,逐章书目
